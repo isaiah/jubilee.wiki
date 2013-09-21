@@ -14,6 +14,12 @@ ssl_keystore "jubilee/keystore.jks"
 # the ssl certification key
 ssl_password "helloworld"
 
+# event bus prefix
+eventbus "/eventbus", inbound: [{}], outbound: [{}]
+
+# clustering
+cluster true
+
 pid "tmp/jubilee.pid"
 stderr_path "log/jubilee.stderr.log"
 stdout_path "log/jubilee.stdout.log"
