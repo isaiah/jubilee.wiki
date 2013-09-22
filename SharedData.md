@@ -1,4 +1,4 @@
-The SharedData provides a convenient way to temporarily persist information, they can be accessed anywhere in your rack application.
+The SharedData provides a convenient way to temporarily persist information, it can be accessed anywhere in your rack application.
 
 There are two different DataStore classes that you can use:
 
