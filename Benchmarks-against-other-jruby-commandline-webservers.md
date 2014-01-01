@@ -62,8 +62,14 @@ $ wrk -t4 -d30s -c100[1] http://test_server:8080/hello_world/json
 
 Output
 -------
+
+Rack
+
 ![Rack](http://i.imgur.com/T1HZQsA.png)
-![Rails](http://i.imgur.com/4fAsWAh.png)
+
+Rails
+
+![Rails](http://i.imgur.com/yYpZX4N.png)
 
 
 [1]: Replace with the concurrency number
