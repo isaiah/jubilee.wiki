@@ -7,3 +7,5 @@ Here are the resource to get you started with jubilee:
 * [Using SharedData](https://github.com/isaiah/jubilee/wiki/SharedData)
 * [Clustering](https://github.com/isaiah/jubilee/wiki/Clustering)
 
+* [Benchmarks](https://github.com/isaiah/jubilee/wiki/Benchmarks-against-other-jruby-commandline-webservers)
+
