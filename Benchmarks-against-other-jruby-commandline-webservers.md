@@ -24,9 +24,9 @@ puma A server written in Ruby, wraps the Ragel parser (from Mongrel)
 
 fishwife A wrapper around jetty 9, forked from mizuno
 
-torquebox-lite A smaller, web-only version of TorqueBox, based on JBOSS [1]
+torquebox-lite A smaller, web-only version of TorqueBox, based on JBOSS
 
-trinidad A wrapper of tomcat [1]
+trinidad A wrapper of tomcat
 
 Benchmark suits
 ---------------
@@ -51,20 +51,19 @@ Wrk
 rack
 
 ```
-$ wrk -t4 -d30s -c100[2] http://test_server:8080/
+$ wrk -t4 -d30s -c100[1] http://test_server:8080/
 ```
 
 rails
 
 ```
-$ wrk -t4 -d30s -c100[2] http://test_server:8080/hello_world/json
+$ wrk -t4 -d30s -c100[1] http://test_server:8080/hello_world/json
 ```
 
 Output
 -------
+![Rack](http://i.imgur.com/T1HZQsA.png)
+![Rails](http://i.imgur.com/4fAsWAh.png)
 
 
-
-[1]: Generates non 2xx response when the concurrency increases
-
-[2]: Replace with the concurrency number
+[1]: Replace with the concurrency number
