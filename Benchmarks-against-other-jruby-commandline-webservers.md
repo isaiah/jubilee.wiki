@@ -65,11 +65,11 @@ Output
 
 Rack
 
-![Rack](http://i.imgur.com/T1HZQsA.png)
+![Rack](http://i.imgur.com/PXhCPWi.png)
 
 Rails
 
-![Rails](http://i.imgur.com/yYpZX4N.png)
+![Rails](http://i.imgur.com/5qkkbBr.png)
 
 
 [1]: Replace with the concurrency number
