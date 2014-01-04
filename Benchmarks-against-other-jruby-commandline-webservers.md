@@ -31,7 +31,7 @@ trinidad A wrapper of tomcat
 Benchmark suits
 ---------------
 
-The suites used are from the [FrameworkBenchmark](https://github.com/TechEmpower/FrameworkBenchmarks), the performance test run against both the rack and rails application. For the json output only. All servers are warmed up before get the final numbers.
+The suites used are from the [FrameworkBenchmark](https://github.com/TechEmpower/FrameworkBenchmarks), the performance test run against both the rack and rails application. For the json output only. All servers are warmed up before getting the final numbers.
 
 Command used to invoke the servers
 ------------
