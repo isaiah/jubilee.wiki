@@ -2,19 +2,18 @@
 # Listen to port 3000
 listen 3000
 
-# the ssl certification path
-ssl_keystore "jubilee/keystore.jks"
+# enable https mode
+ssl keystore: "keystore.jks", password: "hellojubilee"
 
-# the ssl certification key
-ssl_password "helloworld"
+# the directory where the rack app seats in
+working_directory "chatapp"
 
-# event bus prefix
+# rack environment
+environment "development"
+
 eventbus "/eventbus", inbound: [{}], outbound: [{}]
 
-# clustering
-cluster true
+clustering true
 
-pid "tmp/jubilee.pid"
-stderr_path "log/jubilee.stderr.log"
-stdout_path "log/jubilee.stdout.log"
+debug true
 ```
