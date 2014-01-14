@@ -153,7 +153,7 @@ Distributed event bus
 
 To make each Vert.x instance on your network participate on the same event bus, start each Vert.x instance with the --cluster command line switch.
 
-See the [cluster page](https://github.com/isaiah/jubilee/wiki/Cluster) for more information on this.
+See the [cluster page](https://github.com/isaiah/jubilee/wiki/Clustering) for more information on this.
 
 Once you've done that, any Vert.x instances started in cluster mode will merge to form a distributed event bus. 
 
