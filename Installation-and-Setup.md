@@ -11,7 +11,7 @@ Build from source
 Checkout the source from [github](https://github.com/isaiah/jubilee), go to the root directory of the project
 
 ```shell
-bundle && rake install
+bundle && bundle exec rake install
 ```
 
 Get started
