@@ -22,6 +22,6 @@ Then run the rackup file as a normal verticle,
 vertx run config.ru -conf config.json
 ```
 
-Check the [chatapp](https://github.com/isaiah/jubilee/tree/maven/examples/chatapp) for example.
+Check the [chatapp](https://github.com/isaiah/jubilee/tree/master/examples/chatapp) for example.
 
 The code now resides in the branch ```maven```, it's named such because now it requires ```maven``` to build the module.
