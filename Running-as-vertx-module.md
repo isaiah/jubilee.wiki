@@ -1,3 +1,5 @@
+## This is no longer supported in Vert.x 3
+
 ## Rationale
 
 Previously jubilee server was built as a jruby rack server, which embeds vertx. With the change introduced in jubilee 2.0, that in order to gain maximum performance output, the main component is converted to a vertx verticle, enables us to run this project as a vertx module.
