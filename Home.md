@@ -16,6 +16,5 @@ Note that most of the functionality requires a vertx instance, which is only ava
 * [Using EventBus](https://github.com/isaiah/jubilee/wiki/Event-Bus)
 * [Using SharedData](https://github.com/isaiah/jubilee/wiki/SharedData)
 * [Clustering](https://github.com/isaiah/jubilee/wiki/Clustering)
-
 * [Benchmarks](https://github.com/isaiah/jubilee/wiki/Benchmarks-against-other-jruby-commandline-webservers)
 
